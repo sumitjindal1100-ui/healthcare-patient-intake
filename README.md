@@ -1,5 +1,7 @@
 # Healthcare Patient Intake — SQL + BPMN (SA Track)
 
+> **Live demo:** <https://sumitjindal1100-ui.github.io/healthcare-patient-intake/> · One of seven projects in my portfolio: <https://sumitjindal1100-ui.github.io/>
+
 **A single repo combining a SQL analysis and a process redesign for one
 healthcare problem: why one in five patients miss their primary-care
 appointment, and what changes to the intake process would fix it.**
